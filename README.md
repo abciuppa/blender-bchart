@@ -1,167 +1,69 @@
 Bchart
-========
+Bchart is the best way to show your data in simple and animated charts.
 
-**Bchart** is the best way to show your data in awesome simple animated charts.
+5+ 2D chart types (and variants)
+![](./images/Risorsa 3.png)
 
-5+ 2D chart types (and variants):
-========
+
+Main features
+Import .csv data into Blender and create/remove charts;
+![](./images/Risorsa 9.png)
+
+
+Change chart type at anytime;
+![](./images/Risorsa 10.png)
+
+
+Tweak more than 30 parameters to create the best looking chart ever.
+![](./images/Risorsa 11.png)
+
+
+The chart has an origin point to move, rotate and scale it.
+![](./images/Risorsa 13.png)
+
+
+Add animation in one click.
+![](./images/Risorsa 12.png)
+
+
+Anatomy of a chart
+![](./images/Risorsa 1.png)
 Chart elements
-![Image](images/Chart.jpg)
-
-
-More to come, 2D and 3D.
 
 
 
-Main features:
-========
--	Import .csv data into Blender and create/remove charts.
--	Change chart type at anytime.
--	Tweak more than 30 parameters to create the best looking chart ever.
--	The chart has an origin point to move, rotate and scale it.
--	Add animation in one click.
-
-
-Anatomy of a chart:
-========
-
-Chart elements
-![Image](images/chart.jpg)
-
-## Chart elements
-1. plot area
-2. x and y axis
-3. dataset
-4. legend
-5. animation properties
-
-
-### Interface
-
-Main panel
-![Image](images/main_panel.jpg)
-
-
-### Chart settings
-- auto draw
-- draw chart
-- chart type
-- import all system fonts
-
-
-### Chart
-Customized chart properties, like:
-- chart rotation
-- chart size
-- stacked/unstacked
-- value/percent
-- y range
-- y steps
-- [...]
-
-
-### Chart area
-- axis color
-- axis visibility
-- step line lenght
-- step line thickness
-- grid color
-- grid visibility
-- background color
-- global font type
-- global font size
-
-Label settings (x label title, x labels, y label title, y labels)
-- x/y axis names
-- location offset
-- rotation offset
-- decimal lenght
-- custom font color, type and size
-
-
-### Legend
-- toggle visibility
-- location (top, bottom, left, right)
-- alignment (top, bottom, center, left, right)
-- location offset
-- rotation offset
-- bounding box visibility
-- bounding box width
-- legend labels vertical/horizontal spacing
-- legend line vertical offset
-- custom font color, type and size
-
-
-## Chart dataset
-- foreach data column set the data type/function (none, dataset, x labels, y labels)
-- stroke and fill color for dataset type
-- stroke thickness
-- labels visibility
-- labels alignment (top, center, bottom)
-- location offsets
-- rotation offsets
-- decimal position
-- custom font color, type and size
-
-
-## Animation
-- toggle animation on/off
-- start/end frames
-- toggle data labels animation on/off
-- from global/local zero (bar only)
-- dataset linked (pie only)
-- clockwise/counterclockwise (pie only)
-
-
-Data structure:
-========
-
-Data has to be organized in column. Each column represents a dataset: first line contains the name of the dataset, then each subsequent row ca be populated with data.
-The first collumn on the left will be considered as 'X axis' data; but another column can be chosen at any time in the add-on settings.
-The name of the .csv file is used as the name of the chart.
+Interface
+![](./images/main_panel.png)
+Bchart main panel
 
 
 
+Dataset structure
+![](./images/Risorsa 2.png)
+Data has to be organized in column.
 
+Each column represents a dataset: while the first line contains the name of the dataset; each subsequent row can be populated with data.
 
+The first column on the left will be considered as 'X axis' data, but any other column can be chosen at any time in the add-on settings. Just remember that you can only use one column/dataset at a time as a source for "x axis labels".
 
+Important notes
+Do not change the name of the objects, this would make them unrecognizable to the addon.
 
+The name of the .csv file is used as the name of the chart. Currently it cannot be changed, but I am working on making it possible.
 
+Currently it only supports numeric values into the "plot area". That said, you can still use textual data for dataset used as "x axis values" (Into the first column by default, but also in the others if you want).
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Be careful:
-========
-- chart creation can require some time when plotting big datasets or when making animations. Be patient and save often.
+In the future
+I am working on a style system, and my idea is to add new types of charts, animations and supported data sources in addition to .csv: you can give suggestions by contacting me. I will reply as soon as possible.
 
 
 
 Links and contacts:
 ========
-Purchase:
--   [Gumroad](https://gumroad.com/l/btodo)
--   [BlenderMarket](https://blendermarket.com/products/btodo)
 
 Docs:
--   [Project page](https://gitlab.com/abciuppa/blender-btodo)
--   [Documentation](https://gitlab.com/abciuppa/blender-btodo/wikis/Documentation)
+-   [Project page](https://gitlab.com/abciuppa/blender-bchart)
+-   [Documentation](https://gitlab.com/abciuppa/blender-bchart/wikis/Documentation)
 
 Contacts
 -   abciuppa@gmail.com
