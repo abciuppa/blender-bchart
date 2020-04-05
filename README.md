@@ -11,6 +11,7 @@ Bchart is the best way to show your data in simple and animated charts.
 
 
 Main features
+======
 
 Import .csv data into Blender and create/remove charts;
 
