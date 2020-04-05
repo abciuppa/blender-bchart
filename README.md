@@ -2,42 +2,44 @@ Bchart
 ======
 Bchart is the best way to show your data in simple and animated charts.
 
+![](./images/Logo.jpg)
+
 5+ 2D chart types (and variants)
 ======
 
-![](./images/Risorsa 3.png)
+![](./images/Risorsa_3.png)
 
 
 Main features
 
 Import .csv data into Blender and create/remove charts;
 
-![](./images/Risorsa 9.png)
+![](./images/Risorsa_9.png)
 
 
 Change chart type at anytime;
 
-![](./images/Risorsa 10.png)
+![](./images/Risorsa_10.png)
 
 
 Tweak more than 30 parameters to create the best looking chart ever.
 
-![](./images/Risorsa 11.png)
+![](./images/Risorsa_11.png)
 
 
 The chart has an origin point to move, rotate and scale it.
 
-![](./images/Risorsa 13.png)
+![](./images/Risorsa_13.png)
 
 
 Add animation in one click.
 
-![](./images/Risorsa 12.png)
+![](./images/Risorsa_12.png)
 
 
 Anatomy of a chart
 
-![](./images/Risorsa 1.png)
+![](./images/Risorsa_1.png)
 
 Chart elements
 
@@ -53,7 +55,7 @@ Bchart main panel
 Dataset structure
 ======
 
-![](./images/Risorsa 2.png)
+![](./images/Risorsa_2.png)
 
 Data has to be organized in column.
 
