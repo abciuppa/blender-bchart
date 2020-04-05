@@ -82,7 +82,7 @@ Links and contacts:
 ========
 Purchase:
 
--   [Gumroad](https://gumroad.com/bchart)
+-   [Gumroad](https://gumroad.com/l/bchart)
 -   [BlenderMarket]()
 
 Docs:
