@@ -80,6 +80,10 @@ I am working on a style system, and my idea is to add new types of charts, anima
 
 Links and contacts:
 ========
+Purchase:
+
+-   [Gumroad](https://gumroad.com/l/bchart)
+-   [BlenderMarket]()
 
 Docs:
 -   [Project page](https://gitlab.com/abciuppa/blender-bchart)
