@@ -10,8 +10,8 @@ It takes advantage of the Blender's features to generate customizable graphics, 
    :maxdepth: 3
    :caption: Contents:
 
-   charts/Line_2D
-   charts/Area_2D
-   charts/Bar_2D
-   charts/Histogram_2D
-   charts/Pie_2D
+   Line_2D
+   Area_2D
+   Bar_2D
+   Histogram_2D
+   Pie_2D
