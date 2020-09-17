@@ -8,11 +8,13 @@ In addition, the names of the datasets must be unique.
 
 .. image:: images/Risorsa_2.png
     :scale: 35 %
+    :align: center
 
 After exporting, check if .csv data is separated by semicolons, as the example below. If not, use tools like Windows Notepad to replace comma's with semicolons.
 
 .. image:: images/csv_example.jpg
     :scale: 100 %
+    :align: center
 
 Why semicolon? Because some regions across the world use a comma for decimal numbers, so that can generate errors when importing data.
 

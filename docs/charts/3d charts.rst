@@ -1,5 +1,5 @@
 
-Charts
+3D charts
 ==================================
 
 Bchart is a *blender addon* focused on the visual representation of data.
@@ -10,8 +10,6 @@ It takes advantage of the Blender's features to generate customizable graphics, 
    :maxdepth: 3
    :caption: Contents:
 
-   Line_2D
-   Area_2D
-   Bar_2D
-   Histogram_2D
-   Pie_2D
+   bar 3d
+   histogram 3d
+   pie 3d
