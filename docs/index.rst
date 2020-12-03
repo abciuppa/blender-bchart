@@ -9,7 +9,7 @@
 
 
 What is Bchart?
-==================================
+**********************************
 
 Bchart is the best way to show your data in simple and animated graphics.
 
@@ -18,20 +18,6 @@ It takes advantage of the Blender's features to generate customizable graphics, 
 
 
 This `video <https://www.youtube.com/watch?v=-yXpGdodbnU>`_ shows the main features of the addon.
-
-
-.. toctree::
-   :maxdepth: 2
-   :caption: Contents:
-
-   prepare your data
-   anatomy of a chart
-   charts/2d charts
-   charts/3d charts
-   animation
-   examples
-
-
 
 
 Features
@@ -44,12 +30,27 @@ Features
 #. Add **animation**
 
 
+
 Chart types
 **********************************
 
 .. image:: images/Risorsa_3.png
     :scale: 50 %
     :align: center
+
+
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Bchart:
+   :hidden:
+
+   anatomy of a chart
+   prepare your data
+   charts/2d charts
+   charts/3d charts
+   animation
+   examples
 
 
 

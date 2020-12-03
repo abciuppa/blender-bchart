@@ -1,0 +1,14 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Bchart documentation",
+            "type": "shell",
+            "command": "sphinx-build -b html C:/Users/Andrea/Desktop/PROGRAMM/python/bchart/bchart-public/docs C:/Users/Andrea/Desktop/PROGRAMM/python/bchart/bchart-public/docs/_build/html",
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}
