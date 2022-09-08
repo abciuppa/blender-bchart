@@ -3,56 +3,90 @@
    You can adapt this file completely to your liking, but it should at least
    contain the root `toctree` directive.
 
-.. image:: images/Logo.jpg
-    :scale: 40 %
-    :align: center
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Bchart reference manual
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+.. .. figure:: /images/Logo.jpg
+..     :scale: 40 %
+..     :align: center
 
-What is Bchart?
-**********************************
-
-Bchart is the best way to show your data in simple and animated graphics.
-
-It is a *blender addon* focused on the visual representation of data.
-It takes advantage of the Blender's features to generate customizable graphics, using both Grease Pencil and mesh objects.
-
-
-This `video <https://www.youtube.com/watch?v=-yXpGdodbnU>`_ shows the main features of the addon.
-
-
-Features
-**********************************
-
-#. Importing of **.csv data**
-#. **Dynamic** chart editing
-#. More than **30** parameters
-#. Charts can be moved, rotated, scaled at any time
-#. Add **animation**
-
-
-
-Chart types
-**********************************
-
-.. image:: images/Risorsa_3.png
-    :scale: 50 %
-    :align: center
-
+..     BCHART
 
 
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 1
    :caption: Bchart:
    :hidden:
+    
+   about/index.rst
+   anatomy/index.rst
+   charts/index.rst
+   examples/index.rst
+.. animation.rst
 
-   anatomy of a chart
-   prepare your data
-   charts/2d charts
-   charts/3d charts
-   animation
-   examples
+.............................................................................
 
 
+   .. figure:: /images/Logo.jpg
+      :align: center
+      :target: about/index.html
+
+   :doc:`/about/index`
+      An introduction to the **Bchart** addon.
+
+.............................................................................
+
+
+   .. figure:: /images/Risorsa_1.png
+      :scale: 35 %
+      :align: center
+      :target: anatomy/index.html
+
+   :doc:`/anatomy/index`
+      The components of a chart.
+      
+.............................................................................
+
+
+   .. figure:: /images/All_charts.png
+      :scale: 35 %
+      :align: center
+      :target: charts/index.html
+
+   :doc:`/charts/index`
+      A list of the supported charts and parameters.
+      
+.............................................................................
+
+
+   .. figure:: /images/Logo.jpg
+      :align: center
+      :target: examples/index.html
+
+   :doc:`/examples/index`
+      Some examples and *how-to*.
+      
+.............................................................................
+
+
+   .. figure:: /images/Logo.jpg
+      :align: center
+      :target: examples/index.html
+
+   :doc:`/cookbook/index`
+      Smart Bchart cookbook.
+      
+.............................................................................
+
+
+..   .. container:: descr
+
+..      .. figure:: /images/Logo.jpg
+..         :target: animation.rst
+
+..      :doc:`/animation`
+..         Overview of the interface and functionality of all editors.
 
 
 .. Indices and tables

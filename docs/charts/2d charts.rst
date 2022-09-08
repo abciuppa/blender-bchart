@@ -10,8 +10,8 @@ It takes advantage of the Blender's features to generate customizable graphics, 
    :maxdepth: 3
    :caption: Contents:
 
-   line 2d
-   area 2d
-   bar 2d
-   histogram 2d
-   pie 2d
+   Line <line 2d>
+   Area <area 2d>
+   Bar <bar 2d>
+   Histogram <histogram 2d>
+   Pie <pie 2d>

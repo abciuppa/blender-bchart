@@ -1,6 +1,6 @@
- 
-.. _dataformat:
-Prepare your data
+.. _prepare data:
+
+Prepare the data
 ==================================
 
 Data format
@@ -17,7 +17,7 @@ Data format
 
 In summary, Your spreadsheet structure should look similar to this image before exporting into .csv format. Be aware that datasets must be in numeric format. Also, you can change the column for x-axis later, the first column is taken as default.
 
-.. image:: images/Risorsa_2.png
+.. figure:: /images/Risorsa_2.png
     :scale: 35 %
     :align: center
 
@@ -29,7 +29,7 @@ Data exports
 
 The .csv data can be separated by both comma and semicolons, as the example below. Semicolon are recommended because some regions across the world use the comma symbol for decimal numbers, causing errors while importing the data.
 
-.. image:: images/csv_example.jpg
+.. figure:: /images/csv_example.jpg
     :scale: 100 %
     :align: center
 

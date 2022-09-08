@@ -10,6 +10,6 @@ It takes advantage of the Blender's features to generate customizable graphics, 
    :maxdepth: 3
    :caption: Contents:
 
-   bar 3d
-   histogram 3d
-   pie 3d
+   Bar <bar 3d>
+   Histogram <histogram 3d>
+   Pie <pie 3d>
