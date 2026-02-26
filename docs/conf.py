@@ -14,12 +14,13 @@
 # import sys
 # sys.path.insert(0, os.path.abspath('.'))
 
+import sphinx_rtd_theme
+
 # -- Project information -----------------------------------------------------
 
 project = 'bchart'
 copyright = '2020, Andrea Bonomi Boseggia'
 author = 'Andrea Bonomi Boseggia'
-import sphinx_rtd_theme
 
 
 # -- General configuration ---------------------------------------------------
